@@ -1,0 +1,33 @@
+h1,
+h2,
+h3 {
+    text-align: center;
+}
+
+body {
+    display: grid;
+    grid-template-rows: auto 500px auto;
+    row-gap: 20px;
+}
+
+
+main div {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    align-items: center;
+    justify-items: center;
+}
+
+section {
+    height: 380px;
+    width: 90%;
+    display: grid;
+    grid-template-rows: auto 70% auto;
+    grid-template-columns: 70%;
+    justify-content: center;
+}
+
+aside {
+    height: 380px;
+    width: 90%;
+}

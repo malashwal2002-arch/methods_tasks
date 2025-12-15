@@ -1,0 +1,44 @@
+h1,
+h2,
+h3 {
+    text-align: center;
+}
+
+header {
+    float: none;
+    clear: both;
+}
+
+main {
+    display: flow-root;
+
+}
+
+aside {
+    height: 300px;
+    width: 48%;
+    margin-bottom: 30px;
+    margin-left: 20px;
+    float: inline-start;
+}
+
+
+section {
+    height: 300px;
+    width: 48%;
+    margin-right: 20px;
+    float: inline-end;
+    /* display: flow-root; */
+}
+
+article {
+    height: 190px;
+    width: 90%;
+    margin-left: 35px;
+}
+
+
+footer {
+    float: none;
+    clear: both;
+}
